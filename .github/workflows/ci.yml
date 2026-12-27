@@ -65,7 +65,7 @@ jobs:
         run: uvx twine check dist/*
       - name: Test CLI entrypoint from wheel
         run: uvx --from dist/*.whl falcore --version
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: python-dist
           path: dist/
